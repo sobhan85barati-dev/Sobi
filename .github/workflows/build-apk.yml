@@ -26,9 +26,13 @@ jobs:
           chmod +x ./gradlew || true
           sh ./gradlew assembleDebug --stacktrace
 
+      - name: Locate built APKs
+        if: always()
+        run: find . -name "*.apk" -maxdepth 6
+
       - name: Upload APK Artifact
         if: always()
         uses: actions/upload-artifact@v4
         with:
           name: lexigate-apk
-          path: app/build/outputs/apk/debug/
+          path: build/outputs/apk/debug/
