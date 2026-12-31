@@ -30,9 +30,12 @@ jobs:
         if: always()
         run: find . -name "*.apk" -maxdepth 6
 
-      - name: Upload APK Artifact
+      - name: Upload Build Outputs
         if: always()
         uses: actions/upload-artifact@v4
         with:
-          name: lexigate-apk
-          path: build/outputs/apk/debug/
+          name: lexigate-build
+          path: |
+            **/*.apk
+            build/reports/**
+          if-no-files-found: warn
