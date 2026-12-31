@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">LexiGate</string>
+    <string name="service_description">هنگام باز کردن برنامه‌ها یک سؤال واژگان نشان می‌دهد. محتوای صفحه خوانده نمی‌شود.</string>
+    <string name="stats">واژه‌های یادگرفته: %1$d از %2$d موجود (کتاب: ۵۰۴)\nپاسخ‌ها: %3$d\nدرست: %4$d\nدقت: %5$d٪</string>
+    <string name="start_quiz">شروع آزمون</string>
+    <string name="open_accessibility">تنظیمات دسترس‌پذیری</string>
+    <string name="question">معنی این واژه چیست؟</string>
+    <string name="correct">✅ درست</string>
+    <string name="wrong">❌ نادرست. پاسخ: %1$s</string>
+    <string name="next">سؤال بعدی</string>
+    <string name="close">بستن</string>
+</resources>
